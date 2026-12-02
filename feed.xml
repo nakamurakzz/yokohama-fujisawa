@@ -5,7 +5,7 @@
   <link href="https://nakamurakzz.github.io/yokohama-fujisawa/feed.xml" rel="self"/>
   <link href="https://nakamurakzz.github.io/yokohama-fujisawa/"/>
   <id>https://nakamurakzz.github.io/yokohama-fujisawa/</id>
-  <updated>2026-12-02T03:18:22+00:00</updated>
+  <updated>2026-12-02T04:05:08+00:00</updated>
   <author><name>Kaz</name></author>
   <entry>
     <title>Where to meet at Yokohama Station: 3 passages, 2 police boxes</title>
@@ -17,11 +17,11 @@
     <content type="html">&lt;p&gt;Yokohama Station has three east-west passages, six railways, and two police boxes on its west side. &amp;ldquo;Meet me at the west exit police box&amp;rdquo; can mean either one. If you are meeting someone here, name the railway and the gate: JR North Gate, JR Central North Gate, Sotetsu 1st-floor gate.&lt;/p&gt;
 &lt;p&gt;If you do use a police box, say which. The brick one stands outside the West Exit, 2 minutes on foot from the JR Central North Gate by &lt;a href=&#34;https://www.police.pref.kanagawa.jp/ps/tobe/koban_guide.html&#34;&gt;the police&amp;rsquo;s own list&lt;/a&gt;. The one with a cat painted on it is 1 minute from Sotetsu&amp;rsquo;s 1st-floor gate. This piece was checked on 2 December 2026, except where another date is given.&lt;/p&gt;
 &lt;h2 id=&#34;where-i-tell-people-to-stand&#34;&gt;Where I tell people to stand&lt;/h2&gt;
-&lt;p&gt;When I meet someone at Yokohama Station, I name one of two places. One is the north gate, on the Tsuruyacho (鶴屋町) side. The other is in front of the police box on the Gobangai (五番街) side. I choose by the direction we are going afterwards.&lt;/p&gt;
+&lt;p&gt;I have been to Yokohama Station many times. When I meet someone there, I name one of two places. One is the north gate, on the Tsuruyacho (鶴屋町) side. The other is in front of the police box on the Gobangai (五番街) side. I choose by the direction we are going afterwards.&lt;/p&gt;
 &lt;p&gt;The west exit has two police boxes, with one at the rotary as well, so be careful.&lt;/p&gt;
-&lt;p&gt;Those are a resident&amp;rsquo;s names, and I named no railway. This piece matched them against the JR East, city and police pages.&lt;/p&gt;
+&lt;p&gt;Those are a resident&amp;rsquo;s names. This piece matched them against the JR East, city and police pages.&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&amp;ldquo;The north gate&amp;rdquo; is read here as JR&amp;rsquo;s North Gate. That gate is on the Kita passage, and the city labels the passage&amp;rsquo;s west end &amp;ldquo;toward Tsuruyacho&amp;rdquo;. Keikyu has a North Gate too, so this is a reading, and the figure marks it as one.&lt;/li&gt;
+&lt;li&gt;&amp;ldquo;The north gate&amp;rdquo; is JR&amp;rsquo;s North Gate. That gate is on the Kita passage, and the city labels the passage&amp;rsquo;s west end &amp;ldquo;toward Tsuruyacho&amp;rdquo;. Keikyu has a North Gate too, so say &amp;ldquo;JR&amp;rdquo;.&lt;/li&gt;
 &lt;li&gt;The police box on the Gobangai side is the Sotetsu-guchi police box, at the Minami-nishi exit. JR East&amp;rsquo;s guide puts Gobangai just outside that exit.&lt;/li&gt;
 &lt;li&gt;The one at the rotary is the West Exit police box, outside the West Exit, where the west bus terminal is. That match is by elimination, because the police list two posts on the west side.&lt;/li&gt;
 &lt;/ul&gt;
@@ -125,7 +125,7 @@
 &lt;text x=&#34;52&#34; y=&#34;553&#34; font-size=&#34;15&#34; fill=&#34;#14283C&#34;&gt;Sotetsu-guchi police box: cat mural, 1 minute from Sotetsu&#39;s 1st-floor gate&lt;/text&gt;
 &lt;circle cx=&#34;31&#34; cy=&#34;573&#34; r=&#34;11&#34; fill=&#34;#D96A0B&#34;/&gt;
 &lt;text x=&#34;31&#34; y=&#34;578&#34; font-size=&#34;15&#34; font-weight=&#34;700&#34; fill=&#34;#FFFFFF&#34; text-anchor=&#34;middle&#34;&gt;A&lt;/text&gt;
-&lt;text x=&#34;52&#34; y=&#34;578&#34; font-size=&#34;15&#34; fill=&#34;#14283C&#34;&gt;Kaz&#39;s &#34;north gate, Tsuruyacho side&#34;, read here as the JR North Gate&lt;/text&gt;
+&lt;text x=&#34;52&#34; y=&#34;578&#34; font-size=&#34;15&#34; fill=&#34;#14283C&#34;&gt;Kaz&#39;s &#34;north gate, Tsuruyacho side&#34;: the JR North Gate&lt;/text&gt;
 &lt;circle cx=&#34;31&#34; cy=&#34;597&#34; r=&#34;11&#34; fill=&#34;#D96A0B&#34;/&gt;
 &lt;text x=&#34;31&#34; y=&#34;602&#34; font-size=&#34;15&#34; font-weight=&#34;700&#34; fill=&#34;#FFFFFF&#34; text-anchor=&#34;middle&#34;&gt;B&lt;/text&gt;
 &lt;text x=&#34;52&#34; y=&#34;602&#34; font-size=&#34;15&#34; fill=&#34;#14283C&#34;&gt;Kaz&#39;s &#34;police box on the Gobangai side&#34;: police box 2&lt;/text&gt;
@@ -246,8 +246,7 @@
 &lt;p&gt;The Minami passage is the wider of the two the city measures, and its row in the city&amp;rsquo;s table has no lift.&lt;/p&gt;
 &lt;h2 id=&#34;what-this-piece-did-not-check&#34;&gt;What this piece did not check&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;The station itself. No visit was made for this piece. The brick and the mural are as San-tatsu describes them.&lt;/li&gt;
-&lt;li&gt;Which railway&amp;rsquo;s north gate is meant in my two places above. It is read here as JR&amp;rsquo;s.&lt;/li&gt;
+&lt;li&gt;How the two west-side police boxes look. The brick and the mural are as San-tatsu describes them.&lt;/li&gt;
 &lt;li&gt;The distance between the two west-side police boxes. San-tatsu says fairly close, and the addresses are one block number apart.&lt;/li&gt;
 &lt;li&gt;Opening hours for the police boxes. The police pages give none.&lt;/li&gt;
 &lt;li&gt;JR&amp;rsquo;s December timetable, last trains, and gate hours for the other five railways.&lt;/li&gt;
@@ -258,7 +257,8 @@
 &lt;p&gt;Say the railway, then the gate: &amp;ldquo;JR Central North Gate&amp;rdquo;, &amp;ldquo;Sotetsu 1st-floor gate&amp;rdquo;. For the east side, the East Exit is about 2 minutes from JR&amp;rsquo;s central gates by JR East&amp;rsquo;s guide.&lt;/p&gt;
 &lt;p&gt;If the plan is a police box on the west side, say brick or cat.&lt;/p&gt;
 &lt;p&gt;Before 5:35, do not pick the JR North Gate. With a wheelchair, pick a JR gate with a lift to the platforms: Central North, Central South or South.&lt;/p&gt;
-&lt;p&gt;And if the message says only &amp;ldquo;west exit police box&amp;rdquo;, ask which one before you leave home. There are two, and the police call only one of them a koban.&lt;/p&gt;</content>
+&lt;p&gt;And if the message says only &amp;ldquo;west exit police box&amp;rdquo;, ask which one before you leave home. There are two, and the police call only one of them a koban.&lt;/p&gt;
+&lt;p&gt;Corrected on 2 December 2026: an earlier version said no visit was made for this piece. I have been to this station many times. It also called the JR North Gate a reading of my words, and I have since confirmed it.&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Kamaage shirasu in Fujisawa: ¥1,320 a bowl, no fishing from 1 January</title>
